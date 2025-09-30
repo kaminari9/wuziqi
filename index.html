@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>五子棋 - 触屏对战版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>五子棋</h1>
+            <div class="game-info">
+                <div class="player-turn">当前回合: <span id="current-player">黑子</span></div>
+                <button id="restart-btn">重新开始</button>
+                <button id="fullscreen-btn">全屏</button>
+            </div>
+        </div>
+        
+        <div class="board-container">
+            <div id="board" class="board"></div>
+        </div>
+        
+        <div class="game-message" id="game-message">
+            <div class="message-content" id="message-content"></div>
+            <button id="message-close">确定</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
